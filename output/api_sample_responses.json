@@ -1,0 +1,61 @@
+[
+ {
+  "model_version": "1.0",
+  "charger_id": "STN_001_CH_01",
+  "charger_type": "DC_50kW",
+  "station_id": "STN_001",
+  "customer_known": true,
+  "predicted_duration_min": 49.5,
+  "duration_range_min": [
+   45.1,
+   54.0
+  ],
+  "predicted_end_time": "2025-01-14 13:49",
+  "predicted_energy_kwh": 33.0,
+  "energy_range_kwh": [
+   29.2,
+   36.8
+  ],
+  "estimated_cost": 21.15,
+  "latency_ms": 9.24
+ },
+ {
+  "model_version": "1.0",
+  "charger_id": "STN_002_CH_04",
+  "charger_type": "DC_300kW",
+  "station_id": "STN_002",
+  "customer_known": true,
+  "predicted_duration_min": 19.5,
+  "duration_range_min": [
+   17.0,
+   21.9
+  ],
+  "predicted_end_time": "2025-01-14 13:24",
+  "predicted_energy_kwh": 75.5,
+  "energy_range_kwh": [
+   67.4,
+   80.2
+  ],
+  "estimated_cost": 48.34,
+  "latency_ms": 7.46
+ },
+ {
+  "model_version": "1.0",
+  "charger_id": "STN_001_CH_02",
+  "charger_type": "DC_150kW",
+  "station_id": "STN_001",
+  "customer_known": false,
+  "predicted_duration_min": 24.5,
+  "duration_range_min": [
+   22.0,
+   26.9
+  ],
+  "predicted_end_time": "2025-01-18 22:54",
+  "predicted_energy_kwh": 48.8,
+  "energy_range_kwh": [
+   43.1,
+   54.8
+  ],
+  "latency_ms": 9.12
+ }
+]

@@ -1,0 +1,7 @@
+target,charger_type,coverage_80%_range
+duration,DC_50kW,79.92048701702075
+duration,DC_150kW,78.72029119977161
+duration,DC_300kW,79.8847663669748
+energy,DC_50kW,79.6794632873649
+energy,DC_150kW,80.10491756477055
+energy,DC_300kW,81.49297201468913

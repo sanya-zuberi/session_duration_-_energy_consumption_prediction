@@ -1,0 +1,25 @@
+[
+ {
+  "charger_id": "STN_001_CH_01",
+  "customer_id": "CUST_00001",
+  "start_time": "2025-01-14 13:00",
+  "user_type": "fleet",
+  "payment_method": "app",
+  "price_per_kwh": 0.64
+ },
+ {
+  "charger_id": "STN_002_CH_04",
+  "customer_id": "CUST_00001",
+  "start_time": "2025-01-14 13:05",
+  "user_type": "taxi",
+  "payment_method": "rfid",
+  "price_per_kwh": 0.64
+ },
+ {
+  "charger_id": "STN_001_CH_02",
+  "customer_id": "CUST_NEW_999",
+  "start_time": "2025-01-18 22:30",
+  "user_type": "public",
+  "payment_method": "card"
+ }
+]

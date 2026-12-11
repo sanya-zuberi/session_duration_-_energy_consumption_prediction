@@ -1,0 +1,29 @@
+{
+  "train_sessions": 209963,
+  "test_sessions": 84061,
+  "split_date": "2024-07-01",
+  "xgboost": {
+    "duration": {
+      "MAE": 1.998,
+      "RMSE": 2.61,
+      "R2": 0.9639
+    },
+    "energy": {
+      "MAE": 3.201,
+      "RMSE": 4.081,
+      "R2": 0.9371
+    }
+  },
+  "charger_type_average": {
+    "duration": {
+      "MAE": 1.998,
+      "R2": 0.9639
+    },
+    "energy": {
+      "MAE": 3.196,
+      "R2": 0.9371
+    }
+  },
+  "flagged_sessions_%": 1.79,
+  "features": 28
+}
